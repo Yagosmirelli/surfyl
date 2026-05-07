@@ -1,0 +1,6 @@
+.equipe { text-align: center; }
+.membros { display: flex; justify-content: center; gap: 40px; margin-top: 30px; }
+.membro { }
+.fotoPlaceholder { font-size: 50px; background: #f0ebe0; width: 100px; height: 100px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 10px; border: 3px solid #1a6fa8; }
+.membro h4 { margin: 10px 0 5px; }
+.membro p { color: #5a6a7a; margin: 0; }
